@@ -1,0 +1,12 @@
+venv/
+logs/
+.env
+src/__pycache__/
+config/__pycache__/
+ANIME_RECOMMENDER.egg-info
+pipeline/__pycache__/
+utils/__pycache__/
+
+.vscode/
+.idea/
+__pycache__/
